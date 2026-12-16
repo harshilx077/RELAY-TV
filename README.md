@@ -78,12 +78,13 @@ Help make Relay TV a better Telegram entertainment experience for LG Smart TV us
 
 ⚠️ Disclaimer
 
-Relate TV is an independent project and is not affiliated with Telegram or LG Electronics.
+Relay TV is an independent project and is not affiliated with Telegram or LG Electronics.
 
 The application does not host or distribute movies or copyrighted content. Users are responsible for ensuring they have permission to access and stream their media.
 
 ⭐ Support the Project
 
-If you like Relate TV, consider starring this repository and sharing it with the webOS community.
+If you like Relay TV, consider starring this repository and sharing it with the webOS community.
 
-Relate TV — Bringing Telegram entertainment to the big screen.
+Relay TV — Bringing Telegram entertainment to the big screen.
+
