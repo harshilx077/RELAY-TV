@@ -1,90 +1,27 @@
-# RELAY-TV
-A Telegram-powered media streaming app for LG webOS Smart TVs. Watch movies, TV shows and videos directly from Telegram on the big screen.
-Your Telegram. Your Entertainment. Your Big Screen.
-GitHub topics
-telegram webos lg-smart-tv media-player
-video-streaming movies smart-tv
-webos-homebrew telegram-client relate-tv
-entertainment ipk
-📺 Relay TV
+# Relay TV
 
-Stream Telegram. Watch Bigger.
+An unofficial Telegram client for LG webOS TVs. Browse chats and play videos you can access in Telegram directly on the TV, without screen mirroring. Supported videos play without a PC; the optional PC media helper supports additional formats and embedded text subtitles.
 
-Your favourite movies, TV shows and Telegram videos — directly on your LG Smart TV.
+## Download and install
 
-Relay TV is an unofficial Telegram-powered media streaming application designed for LG webOS Smart TVs. Its mission is to transform your Telegram media library into a convenient big-screen entertainment experience.
+1. Open [GitHub Releases](https://github.com/harshilx077/RELAY-TV/releases) and choose a version. Under **Assets**, download the `.ipk`. If an older release puts the IPK in a ZIP, extract it first. GitHub’s automatic **Source code** downloads are not installers.
+2. Enable [Developer Mode](https://webostv.developer.lge.com/develop/getting-started/developer-mode-app) on your LG TV and connect the TV to webOS Dev Manager on your computer.
+3. Close any running copy of Relay TV, install the IPK through webOS Dev Manager, then open Relay TV from the TV home screen.
 
-No more transferring movies to USB drives or relying on screen mirroring. Relate TV aims to make watching Telegram media as simple as using a dedicated streaming platform.
+## Sign in and watch
 
-✨ Key Features & Goals
+- Get your own API ID and API hash from [Telegram’s API development tools](https://my.telegram.org/apps) and enter them in Relay TV. Scan the sign-in QR using **Telegram → Settings → Devices → Link Desktop Device** on your phone.
+- Open a chat and choose a video. Use **OK** to pause or resume and the arrow keys to seek.
+- On v1.3.2, if a video plays without sound, try **Blue → Direct stereo · TV**. If that doesn’t work well, select **Fix sound on TV · Stereo** for AAC stereo. Both options downmix to stereo.
 
-- 🎬 Movie Streaming — Watch movies directly from Telegram.
-- 🍿 TV Shows & Web Series — Enjoy episodic content on your television.
-- ⚡ Direct Streaming — Start watching without waiting for the entire file to download.
-- 📦 Large File Streaming — Designed to handle large video files, including movies exceeding 3 GB.
-- 💬 Telegram Integration — Access media from your Telegram account, channels and groups.
-- 🔍 Media Search — Easily discover videos and movies within accessible Telegram content.
-- 📺 Big-Screen Experience — Designed specifically for LG Smart TVs.
-- 🎮 Remote-Friendly Navigation — Navigate using your television remote.
-- 🎥 Full-Screen Playback — Enjoy an immersive viewing experience.
-- 💾 Storage Efficient — Reduce the need to permanently store large movie files.
-- 🎨 Modern Interface — A clean, minimal and user-friendly television experience.
-- 📦 IPK Installation — Designed for webOS sideloading.
+## Compatibility and privacy
 
-🚀 Why Relay TV?
+Playback depends on your TV, the file’s codecs and bitrate, and your connection. High-bitrate files can still buffer, and 4K playback is not guaranteed. Relay TV does not host media. Only stream content you have permission to use.
 
-Telegram is widely used for sharing videos and large media files. However, accessing that content conveniently on an LG Smart TV can be challenging.
+Anyone with access to the TV can use a saved Telegram session. Sign out on shared TVs, or revoke the session from **Telegram → Settings → Devices** on your phone. Never share your API hash, login codes, sign-in QR, or private chat details.
 
-Relay TV aims to bridge that gap by bringing Telegram media directly to your television, without unnecessary file transfers or complicated playback procedures.
+## Report a problem
 
-📥 Installation
+[Open an issue](https://github.com/harshilx077/RELAY-TV/issues/new) with your TV model, webOS version, Relay TV version, and what happened. For playback issues, include the codecs and audio mode if you know them. Don’t attach private media or credentials.
 
-1. Download the available IPK package from the Releases section.
-2. Install the Developer Mode application on your LG Smart TV.
-3. Enable Developer Mode.
-4. Connect your television using webOS Dev Manager.
-5. Install the Relate TV IPK package.
-6. Launch Relate TV from your television's home screen.
-
-📺 Platform
-
-- LG Smart TVs running webOS
-- Developer Mode installation
-- Compatible webOS Homebrew environments
-
-🛠️ Development Roadmap
-
-- Improved streaming speed and stability
-- Reliable playback of large video files
-- Subtitle support
-- Multiple audio track selection
-- Resume playback
-- Watch history
-- Favourite movies and videos
-- Advanced media search
-- Improved buffering and seeking
-- Expanded video format compatibility
-- High-resolution playback on supported devices
-
-📸 Screenshots
-
-Application screenshots and interface previews will be added here.
-
-🤝 Contributing
-
-Contributions, feature suggestions, bug reports and performance improvements are welcome.
-
-Help make Relay TV a better Telegram entertainment experience for LG Smart TV users.
-
-⚠️ Disclaimer
-
-Relay TV is an independent project and is not affiliated with Telegram or LG Electronics.
-
-The application does not host or distribute movies or copyrighted content. Users are responsible for ensuring they have permission to access and stream their media.
-
-⭐ Support the Project
-
-If you like Relay TV, consider starring this repository and sharing it with the webOS community.
-
-Relay TV — Bringing Telegram entertainment to the big screen.
-
+Relay TV is independent of Telegram and LG Electronics. See the release assets for matching source bundles and bundled third-party notices where provided.
